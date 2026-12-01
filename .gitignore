@@ -3,3 +3,6 @@ data/MTA_Service_Alerts__Beginning_April_2020_20261020.csv
 
 # Python virtual environment
 .venv/
+
+# Review sample, recreated by the notebook
+data/review_sample_100.csv
