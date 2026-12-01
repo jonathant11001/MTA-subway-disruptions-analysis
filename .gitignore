@@ -1,0 +1,5 @@
+# Raw MTA data export (about 147 MB, over the GitHub 100 MB file limit)
+data/MTA_Service_Alerts__Beginning_April_2020_20261020.csv
+
+# Python virtual environment
+.venv/
