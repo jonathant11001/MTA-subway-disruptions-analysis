@@ -54,12 +54,10 @@ I turned three years of raw MTA service alerts into a clean dataset of **56,578 
 │   ├── mta_subway_alerts_2023_2025_clean.csv
 │   ├── mta_subway_routes_long.csv
 │   └── mta_subway_lines.geojson
-├── notebooks/
-│   └── Clean_and_Categorized_MTA_Subway_Alerts_2023_2025.ipynb
-├── outputs/
-│   └── (statistics tables used in the paper)
 ├── images/
 │   └── cause_share_vs_duration.png
+├── notebooks/
+│   └── Clean_and_Categorized_MTA_Subway_Alerts_2023_2025.ipynb
 └── README.md
 ```
 
@@ -85,9 +83,6 @@ I turned three years of raw MTA service alerts into a clean dataset of **56,578 
 
 ### `notebooks/`
 The full pipeline: loading the raw alerts, cleaning, combining updates into incidents, the keyword classifier, comparing it with the AI labels, the hand-check sample, exporting the clean files, and the statistics used in the paper.
-
-### `outputs/`
-CSV tables behind the paper's figures and tables: incidents by line (with and without bridge openings, per mile), duration by cause, single-update incidents, equipment incidents at evening rush vs. other times, and incidents by hour for weekdays vs. weekends.
 
 ---
 
