@@ -4,7 +4,7 @@
 
 I turned three years of raw MTA service alerts into a clean dataset of **56,578 unplanned subway incidents**, classified each one by cause with AI, and analyzed how often, why, and for how long NYC subway riders are disrupted.
 
-**[View the interactive Tableau dashboard]((https://public.tableau.com/app/profile/jonathan.tam1948/viz/NYCSubwayDisruptions20232025/NYCSubwayDisruptions20232025))**
+**[View the interactive Tableau dashboard](https://public.tableau.com/app/profile/jonathan.tam1948/viz/NYCSubwayDisruptions20232025/NYCSubwayDisruptions20232025)**
 
 ![Share of incidents and median alert duration by cause](images/cause_share_vs_duration.png)
 
